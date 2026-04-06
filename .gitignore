@@ -1,0 +1,19 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.log
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# Environment / secrets
+appsettings.Production.json
+
+# OS
+.DS_Store
+Thumbs.db
